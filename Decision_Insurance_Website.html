@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Decision Insurance — BRD Insurance LLC</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+  :root{
+    --bg: #0B0E14;
+    --panel: #141924;
+    --panel-border: #232B3A;
+    --text: #EDEEF0;
+    --muted: #8B93A3;
+    --amber: #F5A623;
+    --steel: #5E86A8;
+    --mono: 'IBM Plex Mono', monospace;
+    --sans: 'Inter', sans-serif;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg); color:var(--text); font-family:var(--sans);
+    line-height:1.6; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 24px;}
+
+  /* HERO */
+  header.hero{padding:100px 0 80px; border-bottom:1px solid var(--panel-border);}
+  .eyebrow{
+    font-family:var(--mono); font-size:13px; color:var(--amber);
+    letter-spacing:0.08em; text-transform:uppercase; margin-bottom:20px;
+    display:flex; align-items:center; gap:10px;
+  }
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--amber); animation:pulse 2s infinite;}
+  @keyframes pulse{0%,100%{opacity:1;} 50%{opacity:0.3;}}
+  @media (prefers-reduced-motion: reduce){.dot{animation:none;}}
+
+  h1{
+    font-family:var(--mono); font-weight:700; font-size:clamp(32px,5vw,54px);
+    line-height:1.15; letter-spacing:-0.01em; max-width:820px; margin-bottom:24px;
+  }
+  h1 .accent{color:var(--amber);}
+  .sub{font-size:19px; color:var(--muted); max-width:640px; margin-bottom:44px;}
+
+  .console{
+    background:var(--panel); border:1px solid var(--panel-border); border-radius:6px;
+    padding:22px 26px; max-width:640px; font-family:var(--mono); font-size:13.5px;
+  }
+  .console .row{display:flex; justify-content:space-between; padding:6px 0; color:var(--muted);}
+  .console .row span:last-child{color:var(--text);}
+  .console .status{color:var(--amber); font-weight:600;}
+
+  /* SECTIONS */
+  section{padding:76px 0; border-bottom:1px solid var(--panel-border);}
+  .label{
+    font-family:var(--mono); font-size:12.5px; color:var(--steel);
+    text-transform:uppercase; letter-spacing:0.08em; margin-bottom:14px;
+  }
+  h2{font-family:var(--mono); font-size:clamp(24px,3.2vw,32px); font-weight:600; margin-bottom:28px; max-width:700px;}
+  p.lede{font-size:17px; color:var(--muted); max-width:680px; margin-bottom:40px;}
+
+  .grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media (max-width:800px){.grid3{grid-template-columns:1fr;}}
+  .card{
+    background:var(--panel); border:1px solid var(--panel-border); border-radius:6px;
+    padding:26px;
+  }
+  .card h3{font-family:var(--mono); font-size:16px; font-weight:600; margin-bottom:12px; color:var(--amber);}
+  .card p{font-size:14.5px; color:var(--muted);}
+
+  .stat-row{display:flex; gap:60px; flex-wrap:wrap; margin-top:10px;}
+  .stat{}
+  .stat .num{font-family:var(--mono); font-size:40px; font-weight:700; color:var(--amber); line-height:1;}
+  .stat .lbl{font-size:13.5px; color:var(--muted); margin-top:8px; max-width:220px;}
+
+  .comp-table{width:100%; border-collapse:collapse; font-size:14px;}
+  .comp-table th{
+    font-family:var(--mono); text-align:left; font-size:12px; text-transform:uppercase;
+    letter-spacing:0.05em; color:var(--steel); padding-bottom:14px; border-bottom:1px solid var(--panel-border);
+  }
+  .comp-table td{padding:16px 0; border-bottom:1px solid var(--panel-border); vertical-align:top; color:var(--muted);}
+  .comp-table td:first-child{color:var(--text); font-weight:500; width:26%;}
+  .comp-table td:nth-child(2){width:24%;}
+
+  .founder{display:flex; gap:40px; flex-wrap:wrap; align-items:flex-start;}
+  .founder .badge{
+    font-family:var(--mono); font-size:12px; color:var(--amber); border:1px solid var(--amber);
+    border-radius:20px; padding:4px 12px; display:inline-block; margin-bottom:6px;
+  }
+
+  footer{padding:50px 0; text-align:left;}
+  footer .row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; font-size:13px; color:var(--muted);}
+  footer a.mail{color:var(--amber); text-decoration:none;}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow"><span class="dot"></span> DECISION INSURANCE — PROGRAM ACTIVE</div>
+    <h1>Coverage that pays on <span class="accent">verified fact</span>,<br>not filed paperwork.</h1>
+    <p class="sub">Specialty insurance for verified operational delay on capital-committed infrastructure. Claims settle from independent, external data — never narrative adjustment.</p>
+
+    <div class="console">
+      <div class="row"><span>NAMED DEPENDENCY</span><span>Oncor Electric — Interconnection Energization</span></div>
+      <div class="row"><span>COMMITMENT ANCHOR</span><span>Executed Interconnection Agreement</span></div>
+      <div class="row"><span>VERIFICATION SOURCE</span><span>ERCOT GIS / PUCT Docket</span></div>
+      <div class="row"><span>STATUS</span><span class="status">MONITORING — NO BREACH</span></div>
+    </div>
+  </header>
+
+  <section id="problem">
+    <div class="label">The Problem</div>
+    <h2>Developers commit real capital against a completion date. A utility or regulator delays them — and the cost bleeds daily, with no product built to cover it.</h2>
+    <div class="stat-row">
+      <div class="stat"><div class="num">2,600 GW</div><div class="lbl">seeking grid interconnection — more than double total U.S. installed capacity</div></div>
+      <div class="stat"><div class="num">13%</div><div class="lbl">completion rate for projects requesting interconnection 2000–2019</div></div>
+      <div class="stat"><div class="num">$0</div><div class="lbl">recovered under traditional coverage, which requires physical damage as the trigger</div></div>
+    </div>
+  </section>
+
+  <section id="product">
+    <div class="label">The Product</div>
+    <h2>Three payout modes, matched to how the loss actually behaves over time.</h2>
+    <div class="grid3">
+      <div class="card"><h3>Idle Capital</h3><p>Linear daily carry cost while a completed asset sits unable to generate revenue.</p></div>
+      <div class="card"><h3>Critical-Date Dependency</h3><p>A pre-agreed scheduled benefit, paid in full if a fixed deadline is missed.</p></div>
+      <div class="card"><h3>Spoilage Capital</h3><p>Asset value minus salvage, for delay causing physical or inventory loss.</p></div>
+    </div>
+  </section>
+
+  <section id="different">
+    <div class="label">Why This Doesn't Already Exist</div>
+    <h2>The two closest categories both leave the same gap open.</h2>
+    <table class="comp-table">
+      <tr><th>Category</th><th>Players</th><th>Why it doesn't compete</th></tr>
+      <tr><td>Weather-Parametric Delay</td><td>Zurich, Descartes, Swiss Re</td><td>Triggers on a weather index, not a named counterparty's non-performance.</td></tr>
+      <tr><td>DSU / Contingent BI</td><td>Marsh, Swiss Re, Gallagher</td><td>Requires an underlying physical damage event as the trigger.</td></tr>
+      <tr><td>Political Risk</td><td>Tokio Marine HCC, MSIG</td><td>Built for cross-border sovereign non-honoring, not domestic utility delay.</td></tr>
+    </table>
+  </section>
+
+  <section id="founder">
+    <div class="label">Founder</div>
+    <div class="founder">
+      <div>
+        <span class="badge">20+ YEARS</span><br>
+        <h3 style="font-family:var(--mono); font-size:20px; margin:10px 0;">Darius Harris</h3>
+        <p style="color:var(--muted); max-width:600px; font-size:15px;">
+          Founder, BRD Insurance LLC. Two decades in insurance claims and catastrophe adjusting, including direct FEMA/NFIP work. Built Decision Insurance's underwriting architecture, moral hazard defense, and loss-data engine from the ground up.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="row">
+      <span>BRD Insurance LLC — Decision Insurance</span>
+      <span>USPTO App. No. 19/704,784</span>
+      <a class="mail" href="mailto:contact@decisioninsurance.com">contact@decisioninsurance.com</a>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>
